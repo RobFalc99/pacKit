@@ -1,0 +1,4 @@
+# PackIt dependencies
+# Pure Python - no external packages required for core functionality.
+# PyInstaller is only needed for building the .exe
+pyinstaller>=6.0
